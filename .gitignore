@@ -1,0 +1,10 @@
+# Godot-generated cache and imports
+.godot/
+
+# Exported builds
+build/
+dist/
+
+# OS metadata
+.DS_Store
+Thumbs.db
